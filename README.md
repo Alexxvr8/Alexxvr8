@@ -16,10 +16,10 @@
 
 ## 🧩 Sobre mí
 
-Desarrollador web y estudiante en **42 Madrid**, donde estoy volviendo a lo esencial: C, gestión de memoria y construir las herramientas desde cero antes de usarlas. Ahora mismo avanzo por el **Milestone 2** del cursus, profundizando en Python: POO, patrones de diseño, imports, data engineering y validación de datos. Me gusta entender qué pasa por debajo, no solo que funcione.
+Desarrollador web y estudiante en **42 Madrid**, donde estoy volviendo a lo esencial: C, gestión de memoria y construir las herramientas desde cero antes de usarlas. Ya cerré el **Milestone 2** (Python a fondo, laberintos y administración de sistemas) y ahora estoy en el **Milestone 3**: concurrencia con hilos en C, LLMs con decodificación restringida y algoritmos de rutas sobre grafos. Me gusta entender qué pasa por debajo, no solo que funcione.
 
 ```
-🔭  Ahora mismo   →  Milestone 2 de 42 · módulos de Python (validación con Pydantic)
+🔭  Ahora mismo   →  Milestone 3 de 42 · Call Me Maybe (LLMs) y Fly-in (grafos y rutas)
 🤝  En paralelo   →  TwoDevLab, junto a otro desarrollador: webs a medida, e-commerce y SEO
 🎮  Me interesa   →  el desarrollo de videojuegos: mecánicas, motores y game feel
 🧠  Disfruto con  →  la resolución de problemas lógicos: algoritmos, puzzles y retos de código
@@ -91,12 +91,18 @@ Desarrollador web y estudiante en **42 Madrid**, donde estoy volviendo a lo esen
 
 ## 🚀 Proyectos de 42
 
-### 🏁 Milestone 1
-> Los fundamentos en **C**: reconstruir las herramientas básicas desde cero — memoria, strings, lectura de ficheros y algoritmia — antes de poder usarlas.
+### 🏁 Milestone 0
+> El punto de partida en **C**: construir mi propia librería estándar desde cero.
 
 | Proyecto | Qué es | Estado |
 |:--|:--|:--|
 | [**Libft**](https://github.com/Alexxvr8/Libft_42) | Mi propia librería estándar de C: memoria, strings y listas enlazadas | ✅ |
+
+### 🏁 Milestone 1
+> Los fundamentos en **C** sobre esa base: lectura de ficheros, argumentos variádicos y algoritmia.
+
+| Proyecto | Qué es | Estado |
+|:--|:--|:--|
 | [**Get_next_line**](https://github.com/Alexxvr8/Get_next_line_42) | Lectura de ficheros línea a línea con buffers estáticos (obligatoria + bonus) | ✅ |
 | [**Printf**](https://github.com/Alexxvr8/Printf_42) | Reimplementación de `printf` con argumentos variádicos | ✅ |
 | [**Push_swap**](https://github.com/Alexxvr8/push_swap) | Algoritmo de ordenación con dos pilas y set mínimo de operaciones | ✅ |
@@ -116,8 +122,26 @@ Desarrollador web y estudiante en **42 Madrid**, donde estoy volviendo a lo esen
 | [**PY_Module07**](https://github.com/Alexxvr8/PY_Module07) | Patrones de diseño: Factory, Capabilities y Strategy | ✅ |
 | [**PY_Module08**](https://github.com/Alexxvr8/PY_Module08) | Data engineering: entornos virtuales, paquetes y configuración de entorno | ✅ |
 | [**PY_Module09**](https://github.com/Alexxvr8/PY_Module09) | Validación de datos con Pydantic: modelos y estructuras anidadas | ✅ |
-| **A-Maze_ing** | Generación y resolución de laberintos | 🔜 Próximamente |
-| **Born2beroot** | Administración de sistemas y virtualización | 🔜 Próximamente |
+| [**PY_Module10**](https://github.com/Alexxvr8/PY_Module10) | Programación funcional: lambdas, funciones de orden superior, closures, functools y decoradores | ✅ |
+| [**A-Maze_ing**](https://github.com/Alexxvr8/A-Maze_ing) | Generador de laberintos en Python (DFS y Kruskal), visualización con MiniLibX y modo Pac-Man · en pareja | ✅ |
+| **Born2beroot** | Servidor Debian en VirtualBox: LVM cifrado, sudo, UFW, SSH y política de contraseñas; bonus con WordPress (lighttpd + MariaDB + PHP) y Fail2ban · *sin repo: es una máquina virtual* | ✅ |
+
+### 🏁 Milestone 3
+> Proyectos completos de principio a fin: **concurrencia en C**, **LLMs** y **algoritmia de grafos** en Python.
+
+| Proyecto | Qué es | Estado |
+|:--|:--|:--|
+| [**Codexion**](https://github.com/Alexxvr8/Codexion) | Simulación concurrente en C con hilos POSIX y mutexes: programadores compitiendo por dongles USB, cooldown, monitor de burnout y planificación FIFO/EDF con cola de prioridad (heap) | ✅ |
+| **Call Me Maybe** | Function calling con un LLM pequeño (Qwen3-0.6B): convertir lenguaje natural en llamadas a funciones en JSON 100 % válido mediante *constrained decoding* | 🔜 Próximamente |
+| [**Fly-in**](https://github.com/Alexxvr8/Fly-in) | Enrutado de una flota de drones por un grafo de zonas con capacidades y costes, minimizando turnos de simulación, con visualización | 🔜 Próximamente |
+
+---
+
+## 🌱 Proyectos personales
+
+| Proyecto | Qué es | Estado |
+|:--|:--|:--|
+| [**Voley_APP**](https://github.com/Alexxvr8/Voley_APP) | Web app para gestionar equipos de vóley: roles de entrenador, coordinador y jugador, partidos, disponibilidad y rotaciones por set, con modo offline para usarla en el pabellón | 🚧 En desarrollo |
 
 ---
 
