@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="199.31861733725958" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="199.31861733725958" y="0" width="119.60725760605034" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="318.9258749433099" y="0" width="103.91819383850837" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="422.8440687818183" y="0" width="32.558590381532134" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="455.4026591633504" y="0" width="3.8359533193231687" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="459.2386124826736" y="0" width="0.7613875173264006" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="188.70114211807004" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="188.70114211807004" y="0" width="122.86088141671321" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="311.56202353478324" y="0" width="113.23591552755967" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="424.79793906234295" y="0" width="30.824231438219115" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="455.62217050056205" y="0" width="3.6570002260197914" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="459.27917072658187" y="0" width="0.7208292734181828" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -39,19 +39,19 @@
                             </div>
                             <small>
                                 <div>542 kB</div>
-                                <div>43.33%</div>
+                                <div>41.02%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#555555" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Python
+                                C
                             </div>
                             <small>
-                                <div>282 kB</div>
-                                <div>22.59%</div>
+                                <div>325 kB</div>
+                                <div>24.62%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -62,8 +62,8 @@
                                 Makefile
                             </div>
                             <small>
-                                <div>10.4 kB</div>
-                                <div>0.83%</div>
+                                <div>10.5 kB</div>
+                                <div>0.8%</div>
                             </small>
                         </div>
                     </section>
@@ -71,13 +71,13 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#555555" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                C
+                                Python
                             </div>
                             <small>
-                                <div>325 kB</div>
-                                <div>26%</div>
+                                <div>353 kB</div>
+                                <div>26.71%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,7 +89,7 @@
                             </div>
                             <small>
                                 <div>88.6 kB</div>
-                                <div>7.08%</div>
+                                <div>6.7%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -101,7 +101,7 @@
                             </div>
                             <small>
                                 <div>2.07 kB</div>
-                                <div>0.17%</div>
+                                <div>0.16%</div>
                             </small>
                         </div>
                     </section>
